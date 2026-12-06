@@ -22,7 +22,7 @@ Research Experience
   * Advisor: Zifei Shan
 * Research Intern at Shanghai AI Lab, June 2023 - December 2023
   * Advisor: Prof. Yu Cheng
-* PhD supervisor: Professor Junxian He (HKUST NLP Group); he previously advised me during undergraduate studies at SJTU
+* PhD supervisor: Professor Junxian He, professor at HKUST NLP Group; he previously advised me during my undergraduate studies at SJTU
 
 Skills
 ======
